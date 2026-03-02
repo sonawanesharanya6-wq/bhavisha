@@ -1,0 +1,9 @@
+git --version
+git config --global --list
+git config --global --username 
+git config --global --useremail
+git config --global --unset
+
+ls
+my name
+123
